@@ -23,6 +23,7 @@ Business question  →  Clean data  →  Useful insight  →  Automated action
     <td width="50%" valign="top">
       <img src="assets/najm-studio.png" width="56" alt="NAJM Studio" />
       <h3>NAJM Studio</h3>
+      <a href="https://github.com/7ehsaCodes/najm-studio"><img src="assets/najm-studio-preview.gif" width="100%" alt="NAJM Studio in motion: a live KPI card among 30 Power BI designs" /></a>
       <p><b>Custom Power BI visuals in seconds.</b> A free Windows app with 30 SVG designs, Deneb templates and
       business-day period measures. Tweak a visual live, copy the DAX, paste it into Power BI.</p>
       <p><code>Rust</code> <code>Tauri</code> <code>React</code> <code>TypeScript</code> <code>DAX</code></p>
@@ -32,6 +33,7 @@ Business question  →  Clean data  →  Useful insight  →  Automated action
     <td width="50%" valign="top">
       <img src="assets/vaultsafe.svg" width="56" alt="VaultSafe" />
       <h3>VaultSafe</h3>
+      <a href="https://github.com/7ehsaCodes/VaultSafe"><img src="assets/vaultsafe-preview.gif" width="100%" alt="VaultSafe in motion: search an account and copy it" /></a>
       <p><b>Your credentials in a local vault.</b> An encrypted Windows vault with a Chrome / Edge extension:
       passwords, secure notes, TOTP, encrypted backups. No remote account, no subscription.</p>
       <p><code>Python</code> <code>PySide6</code> <code>SQLite</code> <code>Windows DPAPI</code> <code>Pytest</code></p>
@@ -40,12 +42,6 @@ Business question  →  Clean data  →  Useful insight  →  Automated action
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/7ehsaCodes/najm-studio">
-    <img src="https://raw.githubusercontent.com/7ehsaCodes/najm-studio/main/docs/galerie-svg.png" width="100%" alt="NAJM Studio — gallery of Power BI SVG visuals" />
-  </a>
-</p>
 
 ## What I work on
 
